@@ -1,0 +1,606 @@
+.app-contenedor {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1rem 2.5rem;
+}
+
+.sidebar-fase1 {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  width: min(460px, calc(100vw - 2rem));
+  overflow: visible;
+  z-index: 60;
+  border: 1px solid #8cb6d3;
+  background: #f1f8fd;
+  border-radius: 12px;
+  padding: 0.7rem 0.8rem;
+  box-shadow: 0 14px 36px rgb(12 46 76 / 28%);
+  opacity: 0;
+  transform: translateY(-8px);
+  pointer-events: none;
+  transition: opacity 170ms ease, transform 170ms ease;
+}
+
+.sidebar-fase1.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.sidebar-fase1 h4 {
+  margin: 0;
+  color: #17456b;
+}
+
+.sidebar-fase1 p {
+  margin: 0.35rem 0 0;
+  color: #27567c;
+  font-size: 0.92rem;
+}
+
+.etiqueta-leccion {
+  margin-top: 0.55rem;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+
+.sidebar-fase1 pre {
+  margin: 0.55rem 0 0;
+  background: #12263a;
+  color: #d9efff;
+  border-radius: 8px;
+  padding: 0.55rem 0.62rem;
+  overflow-x: auto;
+}
+
+.sidebar-fase1 code {
+  font-family: Consolas, 'Courier New', monospace;
+  font-size: 0.82rem;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.sidebar-fase2 {
+  position: fixed;
+  bottom: 1rem;
+  right: 1rem;
+  width: min(460px, calc(100vw - 2rem));
+  z-index: 55;
+  border: 1px solid #cfb089;
+  background: #fff7ea;
+  border-radius: 12px;
+  padding: 0.7rem 0.8rem;
+  box-shadow: 0 14px 34px rgb(81 52 27 / 28%);
+  opacity: 0;
+  transform: translateY(8px);
+  pointer-events: none;
+  transition: opacity 170ms ease, transform 170ms ease;
+}
+
+.sidebar-fase2.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.sidebar-fase2 h4 {
+  margin: 0;
+  color: #5c3a1f;
+}
+
+.sidebar-fase2 p {
+  margin: 0.35rem 0 0;
+  color: #6b4f35;
+  font-size: 0.92rem;
+}
+
+.sidebar-fase2 pre {
+  margin: 0.55rem 0 0;
+  background: #2a2118;
+  color: #fbe9d2;
+  border-radius: 8px;
+  padding: 0.55rem 0.62rem;
+  overflow: visible;
+}
+
+.sidebar-fase2 code {
+  font-family: Consolas, 'Courier New', monospace;
+  font-size: 0.82rem;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.mclopedia {
+  margin-top: 0.8rem;
+  background: linear-gradient(155deg, #f4fbff, #e8f3fc);
+  border: 1px solid #93bdd9;
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.mclopedia-cabecera h2 {
+  margin: 0;
+  font-size: 1.35rem;
+  color: #0f3e63;
+}
+
+.mclopedia-cabecera p {
+  margin: 0.45rem 0 0;
+  color: #244f71;
+}
+
+.mclopedia-tag {
+  display: inline-block;
+  margin: 0 0 0.45rem;
+  padding: 0.24rem 0.62rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  background: #dcefff;
+  color: #16537f;
+}
+
+.mclopedia-pasos {
+  margin-top: 0.9rem;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.7rem;
+}
+
+.mclopedia-pasos article {
+  background: #ffffff;
+  border: 1px solid #c5ddef;
+  border-radius: 10px;
+  padding: 0.75rem;
+}
+
+.mclopedia-pasos h3 {
+  margin: 0;
+  font-size: 1rem;
+  color: #0f3e63;
+}
+
+.mclopedia-pasos p {
+  margin: 0.4rem 0 0;
+  color: #365f80;
+  font-size: 0.91rem;
+}
+
+.mclopedia-atajos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-top: 0.9rem;
+}
+
+.mclopedia-atajos a {
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.88rem;
+  border: 1px solid #6ca0c4;
+  color: #0f3e63;
+  background: #fff;
+  border-radius: 999px;
+  padding: 0.34rem 0.62rem;
+}
+
+.mclopedia-atajos a:hover {
+  background: #dcefff;
+}
+
+.encabezado {
+  background: linear-gradient(120deg, #12355b, #1e5f74);
+  color: #f3fbff;
+  border-radius: 14px;
+  padding: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.encabezado h1 {
+  margin: 0 0 0.4rem;
+  font-size: 1.9rem;
+}
+
+.encabezado p {
+  margin: 0.8rem 0 0;
+  opacity: 0.95;
+}
+
+.panel {
+  background: #ffffff;
+  border: 1px solid #d7e0e8;
+  border-radius: 14px;
+  padding: 1rem;
+  margin-top: 1rem;
+  box-shadow: 0 8px 20px rgb(18 53 91 / 8%);
+}
+
+.panel-titulo {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.8rem;
+  align-items: center;
+}
+
+.panel-titulo h2 {
+  margin: 0;
+}
+
+.mensaje-ciclo {
+  margin: 0.9rem 0 0.1rem;
+  font-weight: 600;
+}
+
+.rejilla {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.tareas h2,
+.personajes h2 {
+  margin-top: 0;
+}
+
+.fila-formulario {
+  display: flex;
+  gap: 0.6rem;
+  margin-bottom: 0.8rem;
+}
+
+.fila-formulario input,
+.entrada-busqueda {
+  width: 100%;
+  border: 1px solid #bccad8;
+  border-radius: 10px;
+  padding: 0.65rem 0.75rem;
+  font-size: 0.95rem;
+}
+
+.resumen-tareas {
+  background: #f2f7fb;
+  border-radius: 10px;
+  padding: 0.55rem 0.7rem;
+  font-size: 0.92rem;
+}
+
+.lista-tareas,
+.lista-personajes {
+  margin: 0.8rem 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.lista-tareas li,
+.lista-personajes li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  border: 1px solid #d9e4ed;
+  border-radius: 10px;
+  padding: 0.55rem 0.65rem;
+}
+
+.personaje-info {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.personaje-info img {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid #c6d9e7;
+}
+
+.personaje-info span {
+  display: block;
+  font-weight: 600;
+}
+
+.personaje-info small {
+  display: block;
+  color: #56738e;
+}
+
+.sin-resultados {
+  justify-content: center;
+  color: #4b657d;
+  font-weight: 600;
+}
+
+.lista-tareas li.completada {
+  background: #effaf2;
+  border-color: #badfc3;
+}
+
+.btn-texto {
+  background: transparent;
+  border: none;
+  text-align: left;
+  color: #14324f;
+  padding: 0;
+  flex: 1;
+}
+
+.btn-eliminar {
+  background: #8a1d2c;
+  color: #fff;
+}
+
+.error {
+  color: #8a1d2c;
+  font-weight: 600;
+}
+
+button {
+  border: 1px solid #14324f;
+  background: #14324f;
+  color: #fff;
+  border-radius: 10px;
+  padding: 0.55rem 0.8rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1f4f79;
+}
+
+.capitulo-dos {
+  margin-top: 1.4rem;
+  background: linear-gradient(150deg, #fffdf8, #f8f3e8);
+  border-color: #e4d8c4;
+}
+
+.capitulo-header h2 {
+  margin: 0;
+  font-size: 1.65rem;
+  color: #53331a;
+}
+
+.capitulo-header p {
+  margin: 0.4rem 0 0;
+  color: #6b4d31;
+}
+
+.capitulo-tag {
+  display: inline-block;
+  margin: 0 0 0.45rem;
+  padding: 0.2rem 0.56rem;
+  border-radius: 999px;
+  border: 1px solid #c7aa84;
+  background: #fbe8d0;
+  color: #694018;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+}
+
+.capitulo-guia {
+  margin-top: 0.9rem;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.7rem;
+}
+
+.capitulo-guia article {
+  background: #fff;
+  border: 1px solid #eadfcd;
+  border-radius: 10px;
+  padding: 0.72rem;
+}
+
+.capitulo-guia h3 {
+  margin: 0;
+  color: #53331a;
+  font-size: 0.97rem;
+}
+
+.capitulo-guia p {
+  margin: 0.36rem 0 0;
+  color: #6d5239;
+  font-size: 0.9rem;
+}
+
+.capitulo-rejilla {
+  margin-top: 0.95rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.capitulo-card {
+  border: 1px solid #e8dcc8;
+  background: #fff;
+  border-radius: 12px;
+  padding: 0.9rem;
+}
+
+.capitulo-card h3 {
+  margin: 0;
+  color: #52341b;
+}
+
+.estado-resumen {
+  margin: 0.55rem 0 0;
+  background: #f7f2e9;
+  border-radius: 8px;
+  padding: 0.52rem 0.65rem;
+  color: #5f452c;
+  font-weight: 600;
+}
+
+.metricas {
+  display: grid;
+  gap: 0.35rem;
+  margin-top: 0.65rem;
+}
+
+.metricas p {
+  margin: 0;
+}
+
+.dato-interactivo {
+  border: 1px dashed transparent;
+  border-radius: 8px;
+  padding: 0.3rem 0.4rem;
+  transition: background-color 160ms ease, border-color 160ms ease;
+}
+
+.dato-interactivo:hover,
+.dato-interactivo:focus {
+  background: #f3ecdf;
+  border-color: #c9a778;
+  outline: none;
+}
+
+.acciones-panel {
+  margin-top: 0.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.panel-clase {
+  margin-top: 0.75rem;
+  border: 1px solid #dbc6a8;
+  background: #fff8ec;
+  border-radius: 10px;
+  padding: 0.62rem 0.72rem;
+}
+
+.panel-clase h4 {
+  margin: 0;
+  color: #5f4025;
+}
+
+.panel-clase p {
+  margin: 0.35rem 0 0;
+  color: #6a4f36;
+  font-size: 0.92rem;
+}
+
+.panel-clase pre {
+  margin: 0.55rem 0 0;
+  background: #2a2118;
+  color: #fbe9d2;
+  border-radius: 8px;
+  padding: 0.55rem 0.62rem;
+  overflow: visible;
+}
+
+.panel-clase code {
+  font-family: Consolas, 'Courier New', monospace;
+  font-size: 0.82rem;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.lista-planetas,
+.lista-bitacora {
+  margin: 0.75rem 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.planeta-item,
+.lista-bitacora li {
+  border: 1px solid #e2d4be;
+  border-radius: 9px;
+  background: #fffcf5;
+  padding: 0.56rem 0.62rem;
+}
+
+.vacio {
+  text-align: center;
+  color: #6a563f;
+  font-weight: 600;
+}
+
+.form-bitacora {
+  margin-top: 0.72rem;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.form-bitacora input,
+.form-bitacora textarea {
+  width: 100%;
+  border: 1px solid #cebda3;
+  border-radius: 9px;
+  padding: 0.56rem 0.66rem;
+  font: inherit;
+}
+
+.form-bitacora textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.acciones-formulario,
+.acciones-item {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.lista-bitacora li {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.lista-bitacora li p {
+  margin: 0.35rem 0 0;
+  color: #5f4a31;
+}
+
+.lista-bitacora li img {
+  width: 100%;
+  max-width: 320px;
+  border-radius: 9px;
+  border: 1px solid #d9c6aa;
+}
+
+@media (max-width: 850px) {
+  .rejilla {
+    grid-template-columns: 1fr;
+  }
+
+  .mclopedia-pasos {
+    grid-template-columns: 1fr;
+  }
+
+  .capitulo-guia,
+  .capitulo-rejilla {
+    grid-template-columns: 1fr;
+  }
+
+  .panel-titulo {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .sidebar-fase1 {
+    top: 0.6rem;
+    right: 0.6rem;
+    width: min(96vw, 500px);
+  }
+
+  .sidebar-fase2 {
+    bottom: 0.6rem;
+    right: 0.6rem;
+    width: min(96vw, 500px);
+  }
+}
